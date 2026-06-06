@@ -1,0 +1,24 @@
+:root {
+  /* Luna brand - sage green from client brief */
+  --color-primary: #7D9B76;
+  --color-primary-hover: #6a8a63;
+  --color-primary-light: #e8f0e6;
+  --color-primary-dark: #2D3F2F;
+
+  --color-background: #ffffff;
+  --color-background-secondary: #f9f7f4;
+  --color-background-tertiary: #f3f0eb;
+  --color-background-dark: #2D3F2F;
+
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #4a4a4a;
+  --color-text-tertiary: #888888;
+  --color-text-inverse: #ffffff;
+  --color-text-muted: #9a9a8a;
+
+  --color-border: #e0ddd8;
+  --color-border-hover: #c8c5be;
+
+  --color-overlay: rgba(45, 63, 47, 0.55);
+  --color-overlay-light: rgba(45, 63, 47, 0.3);
+}
